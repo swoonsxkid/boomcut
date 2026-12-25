@@ -1,0 +1,14 @@
+node_modules
+.vercel
+.grok/*
+!.grok/app-env.json
+artifacts
+screenshots
+dist
+.env
+.env.*
+*.log
+.nitro
+AGENTS.md
+AGENTS.project.md
+.node_modules.lock
